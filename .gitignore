@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+signing.properties
+keystore.properties
+.env
+.env.*
+test_utv_frame
+__pycache__/
+*.pyc
